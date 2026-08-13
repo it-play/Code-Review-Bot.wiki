@@ -1,4 +1,4 @@
-# GSML 코드 리뷰 봇
+# GSML 기반 코드 리뷰 봇
 
 Pull Request를 열면 **GSML 모델이 변경분을 읽고 인라인 리뷰 코멘트를 남긴다.**
 `gemini-code-assist` 를 대체하려고 만들었다.
