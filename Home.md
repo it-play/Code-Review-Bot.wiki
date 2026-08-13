@@ -3,22 +3,19 @@
 Pull Request를 열면 **GSML 모델이 변경분을 읽고 인라인 리뷰 코멘트를 남긴다.**
 `gemini-code-assist` 를 대체하려고 만들었다.
 
-- 리뷰할 코드가 OpenAI 같은 상용 LLM 제공자로 나가지 않는다. 학교에서 직접 돌리는 모델을 쓴다
-- GitHub Actions를 쓰지 않는다. Actions 실행 기록도, Actions 분 소모도 없다
-- 리포지토리에 아무것도 추가하지 않아도 동작한다
+## 문서
 
-## 어디부터 보면 되나
+### 설치
+- [봇 붙이기](Getting-Started)
 
-**우리 리포지토리에 봇을 붙이고 싶다면**
-→ [봇 붙이기](Getting-Started)
+### 사용법
+- [사용법](Usage)
 
-**이미 봇이 달려 있고, 쓰는 법이 궁금하다면**
-→ [쓰는 법](Usage)
+### 설정
+- [설정](Repository-Config)
+- [리뷰 강도 조정](Review-Tuning)
 
-**리뷰 결과를 우리 팀에 맞게 바꾸고 싶다면**
-→ [설정](Repository-Config) · [리뷰 강도 조정](Review-Tuning)
-
-**리뷰가 안 달리거나 이상하다면**
+### 문제 해결
 → [문제 해결](Troubleshooting)
 
 ## 30초 요약
