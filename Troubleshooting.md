@@ -25,7 +25,7 @@ Draft는 자동 리뷰 대상이 아니다. Ready for review로 바꾸거나 `/r
 `.reviewbot/config.yml` 을 확인한다. 이 값이 `false` 면 `/review` 로만 리뷰가 돈다.
 
 **5. 웹훅이 서버에 도착했나** 📮
-App 설정의 **Advanced → Recent Deliveries** 에서 최근 전송 기록과 응답 코드를 볼 수 있다.
+App 설정의 **Advanced → Recent Deliveries** 에서 최근 전송 기록과 응답 코드를 확인한다.
 (App 소유자만 볼 수 있다.)
 
 | 응답 | 뜻 |
