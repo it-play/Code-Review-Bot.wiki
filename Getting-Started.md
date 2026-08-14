@@ -36,4 +36,4 @@ GSML 모델이 크고 GSM SV 로컬 GPU에서 동작하기 때문에 `gemini-cod
 
 기본 설정 값이 조직이나 취향에 맞지 않는 경우 리포지토리 루트에 `.reviewbot/config.yml` 을 만들어 세부적으로 조정할 수 있습니다.
 
-전체 항목은 [설정](Repository-Config)에, 상황별 추천 조합은 [리뷰 강도 조정](Review-Tuning) 문서를 참조하세요.
+전체 항목은 [설정](Repository-Config), 상황별 추천 조합은 [리뷰 강도 조정](Review-Tuning) 문서를 참조하세요.
