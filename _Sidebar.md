@@ -2,9 +2,9 @@
 
 - [홈](Home)
 
-**시작하기**
+**사용법**
 - [시작하기](Getting-Started)
-- [쓰는 법](Usage)
+- [사용법](Usage)
 
 **설정**
 - [설정 항목](Repository-Config)
