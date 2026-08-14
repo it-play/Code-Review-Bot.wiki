@@ -14,10 +14,9 @@
 3. `.reviewbot.yml`
 4. `.reviewbot.yaml`
 
-## 전체 예시
+## 예시
 
 ```yaml
-model: darwin-35b-q4_k_m.gguf
 language: ko
 temperature: 0.2
 maxOutputTokens: 16384
@@ -32,13 +31,8 @@ exclude:
 
 autoReview: true
 minSeverity: minor
-minConfidence: 0.5
 maxInlineComments: 25
 triggerPrefix: '/review'
-
-customInstructions: |
-  - 이 리포지토리는 TypeScript strict 모드다. any 사용을 지적하라.
-  - 외부 API 호출에는 반드시 타임아웃과 재시도가 있어야 한다.
 ```
 
 전부 적을 필요는 없습니다. **적은 항목만 바뀌고 나머지는 기본값**이 적용됩니다.
@@ -48,11 +42,9 @@ customInstructions: |
 | 항목 | 타입 | 기본값 |
 | --- | --- | --- |
 | [`minSeverity`](#minseverity) | 열거형 | `minor` |
-| [`minConfidence`](#minconfidence) | 숫자 | `0.5` |
 | [`maxInlineComments`](#maxinlinecomments) | 숫자 | `25` |
 | [`exclude`](#exclude--include) | 문자열 배열 | [아래 참고](#exclude--include) |
 | [`include`](#exclude--include) | 문자열 배열 | `[]` (제한 없음) |
-| [`customInstructions`](#custominstructions) | 문자열 | `''` |
 | [`autoReview`](#autoreview) | 불리언 | `true` |
 | [`triggerPrefix`](#triggerprefix) | 문자열 | `/review` |
 | [`language`](#language) | 문자열 | `ko` |
@@ -61,8 +53,6 @@ customInstructions: |
 | [`maxPromptChars`](#maxpromptchars) | 숫자 | `140000` |
 | [`maxOutputTokens`](#maxoutputtokens) | 숫자 | `16384` |
 | [`temperature`](#temperature) | 숫자 | `0.2` |
-| [`model`](#model--baseurl) | 문자열 | `darwin-35b-q4_k_m.gguf` |
-| [`baseUrl`](#model--baseurl) | 문자열 | 관리자 설정 |
 
 ## 리뷰 강도
 
@@ -177,6 +167,4 @@ triggerPrefix: '/gsml-code-review-bot review'
 
 서버 쪽에서 특정 항목을 고정해 둘 수 있으며, **이 경우 리포지토리 설정보다 서버 설정이 우선합니다.** 설정을 분명히 적었는데도 반영되지 않는다면 이 경우일 수 있습니다.
 
-고정 대상이 될 수 있는 항목은 `model` · `baseUrl` · `language` · `minSeverity` · `autoReview` · `maxFiles` · `triggerPrefix` · `customInstructions`입니다. 나머지 항목(`minConfidence` · `maxInlineComments` · `exclude` · `include` 등)은 **항상 리포지토리 설정이 적용됩니다.**
-
-무엇이 고정되어 있는지는 관리자에게 문의하시기 바랍니다.
+고정 대상 `model` · `baseUrl` 입니다. 나머지 항목(`minConfidence` · `maxInlineComments` · `exclude` · `include` 등)은 **항상 리포지토리 설정이 적용됩니다.**
