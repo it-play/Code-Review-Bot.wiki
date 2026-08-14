@@ -3,7 +3,7 @@
 - [홈](Home)
 
 **시작하기**
-- [봇 붙이기](Getting-Started)
+- [시작하기](Getting-Started)
 - [쓰는 법](Usage)
 
 **설정**
