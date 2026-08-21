@@ -37,4 +37,4 @@
 
 기본 설정 값이 조직에 맞지 않는 경우 리포지토리 루트에 `.reviewbot/config.yml` 을 만들어 세부적으로 조정할 수 있습니다.
 
-전체 항목은 [설정](Repository-Config), 상황별 추천 조합은 [리뷰 강도 조정](Review-Tuning) 문서를 참조하세요.
+자세한 내용은 [설정](Repository-Config) 문서를 참조하세요.
